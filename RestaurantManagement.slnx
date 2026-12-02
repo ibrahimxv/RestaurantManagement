@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RestaurantManagement.Business/RestaurantManagement.Business.csproj" />
+  <Project Path="RestaurantManagement.DataAccess/RestaurantManagement.DataAccess.csproj" />
+  <Project Path="RestaurantManagement.Entity/RestaurantManagement.Entity.csproj" />
+  <Project Path="RestaurantManagement.Presentation/RestaurantManagement.Presentation.csproj" />
+</Solution>
