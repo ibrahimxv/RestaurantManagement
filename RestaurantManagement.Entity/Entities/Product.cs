@@ -10,4 +10,5 @@ public class Product : BaseEntity
     public Category Category { get; set; } = new Category();
     public DateTime CreatedAt { get; set; }
     public bool IsActive { get; set; }
+    public List<OrderItem> OrderItem { get; set; } = new List<OrderItem>();
 }
